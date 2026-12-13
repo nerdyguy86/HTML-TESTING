@@ -1,0 +1,13 @@
+layout: page
+title: "WebGPU Urban City"
+permalink: https://nerdyguy86.github.io/HTML-TESTING/index.html
+lsi: false
+safe: true
+source: https://nerdyguy86.github.io/HTML-TESTING/
+incremental: false
+highlighter: rouge
+gist:
+  noscript: false
+kramdown:
+  math_engine: mathjax
+  syntax_highlighter: rouge
